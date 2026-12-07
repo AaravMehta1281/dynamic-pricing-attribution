@@ -1,6 +1,6 @@
 # Trial 2: scored against the answer key
 
-**How this was scored.** The predictions were built, run and pushed (commit `70007eb`) **before** the answer key was opened. They were then scored with the answer key's `score.py`, against `uplift_pricer_days`: actual minus no-pricer revenue on the pricer days, from a re-simulation with identical customers and random draws. Nothing was changed after scoring. The "what if" figures in section 4 are analysis only and are labelled as informed by the truth.
+**How this was scored.** The predictions were built, run and pushed to GitHub **before** the answer key was opened. (The original commit history was later consolidated into a single commit when the repository was cleaned up for publication, so that commit is no longer visible.) They were then scored with the answer key's `score.py`, against `uplift_pricer_days`: actual minus no-pricer revenue on the pricer days, from a re-simulation with identical customers and random draws. Nothing was changed after scoring. The "what if" figures in section 4 are analysis only and are labelled as informed by the truth.
 
 Per-studio scores: [`scores/scored_per_studio_pooled.csv`](../scores/scored_per_studio_pooled.csv), [`scores/scored_per_studio_pilot_only.csv`](../scores/scored_per_studio_pilot_only.csv).
 

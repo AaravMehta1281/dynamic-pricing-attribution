@@ -12,7 +12,14 @@ On a synthetic 40-business benchmark (Trial 2), scored blind against the true up
 - **Lower error:** average error was $1,468, vs. $3,615 for the slot holdout and $2,514 for the same model without pooling.
 - **Right direction:** the sign of the effect was right for 39 of 40 businesses, and the correlation with the truth was 0.84 (slot holdout: 0.16).
 - **Offers matter:** personal offers made up 86% of the true uplift, and the slot holdout can't measure them at all.
-- **Blind evaluation:** predictions were committed before the answer key was opened, and every decision and self-check is documented.
+- **Blind evaluation:** the model was built and its predictions were finalized before the answer key was opened, and every decision and self-check is documented. (The original commit history was consolidated into one commit when the repository was published.)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/trial2_estimate_vs_truth_dark.png">
+  <img alt="Two scatter plots of estimated vs. true uplift per studio. Hierarchical model: 40 studios, 95% of 90% ranges contain the truth, average error $1,468. Slot-holdout baseline: 16 studios, 25% of ranges contain the truth, average error $3,615." src="figures/trial2_estimate_vs_truth_light.png">
+</picture>
+
+*Each dot is one studio's estimate, plotted against the true uplift; the bar is its 90% range. Points on the dashed line are perfect. Hollow dots are studios whose range missed the truth. Made by [`figures/make_figures.py`](figures/make_figures.py) from the committed score files.*
 
 Trial 1 was humbling: the pilots were too noisy for the business tags to help, and pooling over-shrank the outliers. Trial 2 built on those lessons.
 
@@ -29,7 +36,7 @@ The goal is to estimate how much money a dynamic pricer (dynamic pricing plus pe
 
 **For comparison,** a **slot-holdout baseline** (an 80/20 split of time slots, the method commonly used in production) is implemented and scored on the same data.
 
-| | [Trial 1](Trial%201/) | [Trial 2](Trial%202/) |
+| | [Trial 1](trial1-multi-design/) | [Trial 2](trial2-pilot/) |
 |---|---|---|
 | Benchmark | 7 alternative pilot designs per studio | One design: pricer-on days vs. normal days, offers redeemable on pricer-on days only |
 | Target | Pricer fully on vs. off, $ per 30 days | Pricer-day uplift, total $ over the pilot |
@@ -44,10 +51,10 @@ Each trial folder has its own README, with `docs/` (decisions, self-checks, resu
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements.txt
 ```
 
-Then run commands from inside a trial folder (see its README), e.g. `cd "Trial 2" && ../.venv/bin/python -m solver`.
+Then run commands from inside a trial folder (see its README), e.g. `cd trial2-pilot && ../.venv/bin/python -m solver`.
 
 **Data and answer keys aren't in this repository.** Each trial's data and answer-key folders are kept local and git-ignored. The hierarchical model was built and run without its trial's answer key, which was opened only to score finished predictions. The exceptions are stated in the docs:
 - In Trial 1, one prior (σ_studio) was loosened after scoring.
