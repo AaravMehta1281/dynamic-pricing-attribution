@@ -75,8 +75,8 @@ This is unchanged from Trial 1:
 | h | N(holdout mean, max(20, 0.5 × mean)) | |
 | σ_cust | HalfNormal(2 × the larger arm sd) | |
 
-- **Why σ_studio is 0.10, not the spec's 0.03.** In Trial 1 (a different benchmark), the spec's 0.03 put about 80% of the weight on the prior. That over-shrank studios that really were unusual, and the user prefers more weight on each studio's own data. In Trial 1 the data, not this prior, ended up deciding σ_studio. It's carried over as a lesson from Trial 1, not tuned on Trial 2.
-- **Pilot-only version (the user's standing request).** θ ~ N(0, 0.10) and ψ ~ N(0, 0.5), with no other studios. It's written to `predictions/predictions_pilot_only.csv`.
+- **Why σ_studio is 0.10, not the spec's 0.03.** In Trial 1 (a different benchmark), the spec's 0.03 put about 80% of the weight on the prior. That over-shrank studios that really were unusual, and the project owner prefers more weight on each studio's own data. In Trial 1 the data, not this prior, ended up deciding σ_studio. It's carried over as a lesson from Trial 1, not tuned on Trial 2.
+- **Pilot-only version (to measure what pooling adds).** θ ~ N(0, 0.10) and ψ ~ N(0, 0.5), with no other studios. It's written to `predictions/predictions_pilot_only.csv`.
 
 **Fits per studio**
 

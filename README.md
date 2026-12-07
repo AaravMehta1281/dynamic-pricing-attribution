@@ -1,5 +1,7 @@
 # Dynamic pricer attribution
 
+[![tests](https://github.com/AaravMehta1281/dynamic-pricing-attribution/actions/workflows/tests.yml/badge.svg)](https://github.com/AaravMehta1281/dynamic-pricing-attribution/actions/workflows/tests.yml)
+
 **Did the pricing actually make money?** Dynamic-pricing tools say they raise revenue, but the usual way to measure it (holding back 20% of time slots) is noisy and misses most of the effect. This project is an attribution engine that randomizes prices by day, compares each day with its own forecast, and uses a hierarchical Bayesian model to borrow strength from similar businesses.
 
 *Python · PyMC · pandas · Bayesian hierarchical modelling · causal inference · experiment design*
@@ -21,9 +23,15 @@ On a synthetic 40-business benchmark (Trial 2), scored blind against the true up
 
 *Each dot is one studio's estimate, plotted against the true uplift; the bar is its 90% range. Points on the dashed line are perfect. Hollow dots are studios whose range missed the truth. Made by [`figures/make_figures.py`](figures/make_figures.py) from the committed score files.*
 
-Trial 1 was humbling: the pilots were too noisy for the business tags to help, and pooling over-shrank the outliers. Trial 2 built on those lessons.
-
 All data is synthetic.
+
+## How the project evolved
+
+1. **Trial 1: build to the spec, then score blind.** I implemented an attribution spec on a benchmark with seven alternative pilot designs per studio and scored it against the answer key only once it was finished. Two lessons: the pilots were too noisy for the studio tags (business type, family) to help, and the spec's tight pooling prior (σ_studio ~ HalfNormal(0.03)) put about 80% of the weight on other studios. That made it over-shrink the genuinely unusual ones: one studio truly lost about $18k a month, while the pooled model said it gained. I loosened that prior to HalfNormal(0.10) and labelled the change as truth-informed.
+2. **Build the baseline properly.** To make the comparison fair, I implemented the standard 80/20 slot holdout faithfully from its spec, plus a visitor-level variant. Its 90% ranges contained the truth only 60% of the time.
+3. **Trial 2: a new benchmark, scored blind again.** I kept the looser prior as a lesson from Trial 1 (it was not tuned on Trial 2) and used the customer holdout to measure how offers shifted spending onto normal days, which the day contrast alone can't see. Scored blind, 95% of its 90% ranges contained the truth. Offers turned out to drive most of the uplift (86%), which is exactly the part a slot holdout can't measure.
+
+Every assumption is in each trial's `docs/DECISIONS.md`, and the checks that need no answer key (fake pilots run on pre-pilot history, and an arithmetic check) are in `docs/SELF_CHECK.md`.
 
 ## Details
 
@@ -47,6 +55,17 @@ The goal is to estimate how much money a dynamic pricer (dynamic pricing plus pe
 
 Each trial folder has its own README, with `docs/` (decisions, self-checks, results, answer-key comparisons), `predictions/`, `checks/`, `scores/` and `solver/`.
 
+## Repository layout
+
+| Path | What's in it |
+|---|---|
+| [`trial1-multi-design/`](trial1-multi-design/) | Trial 1: solver, predictions, scores, self-checks and docs (seven pilot designs per studio) |
+| [`trial2-pilot/`](trial2-pilot/) | Trial 2: the same structure, plus unit tests in `tests/` |
+| [`figures/`](figures/) | The headline chart and the script that rebuilds it from committed scores |
+| [`.github/workflows/`](.github/workflows/) | CI: runs the unit tests and rebuilds the figures on every push |
+
+Each trial folder has its own README with run commands and a module-by-module map of `solver/`.
+
 ## Setup
 
 ```bash
@@ -54,8 +73,16 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 ```
 
-Then run commands from inside a trial folder (see its README), e.g. `cd trial2-pilot && ../.venv/bin/python -m solver`.
+## What runs without the benchmark data
 
-**Data and answer keys aren't in this repository.** Each trial's data and answer-key folders are kept local and git-ignored. The hierarchical model was built and run without its trial's answer key, which was opened only to score finished predictions. The exceptions are stated in the docs:
+- **Unit tests:** `cd trial2-pilot && ../.venv/bin/python -m pytest`. These check each estimator against hand-calculated answers on small synthetic inputs: the day contrast, the customer-holdout statistics, the fake-pilot assignment, the slot-holdout uplift and its interval, the bootstrap, and the likelihood used in the Bayesian model.
+- **Figures:** `.venv/bin/python figures/make_figures.py` rebuilds the chart from the committed score files.
+- **Results:** every prediction, diagnostic, score and self-check output is committed under each trial's `predictions/`, `scores/` and `checks/`.
+
+## Data
+
+The two benchmark packages (synthetic booking data for 40 studios, plus a separate answer key with the true uplift) aren't included in this repository. With a benchmark package in a trial folder, run the full pipeline from there, e.g. `cd trial2-pilot && ../.venv/bin/python -m solver`.
+
+The hierarchical model was built and run without its trial's answer key, which was opened only to score finished predictions. The exceptions are stated in the docs:
 - In Trial 1, one prior (σ_studio) was loosened after scoring.
 - The slot-holdout baseline was run on Trial 2 after that key had been opened. Its choices come straight from the baseline's spec.

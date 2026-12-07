@@ -85,7 +85,7 @@ The method is the **attribution spec** (Oct 31, 2026): prices are randomized by 
   | σ_cust | HalfNormal(2 × the larger arm sd) |
 
   This was set before looking at any results.
-- **Pilot-only version (user request).** The same Layer 2 with only the skeptical prior: θ ~ N(0, 0.10), φ ~ N(0, 0.5). This is the spec's "pilot-only result". It's written to `predictions/predictions_pilot_only.csv`, and the pooled result to `predictions/predictions.csv`, so the value of pooling can be judged directly.
+- **Pilot-only version (to measure what pooling adds).** The same Layer 2 with only the skeptical prior: θ ~ N(0, 0.10), φ ~ N(0, 0.5). This is the spec's "pilot-only result". It's written to `predictions/predictions_pilot_only.csv`, and the pooled result to `predictions/predictions.csv`, so the value of pooling can be judged directly.
 - **Other fits per studio:**
   - **Prior only:** the pooled model with the pilot likelihood switched off.
   - **Harsher prior:** μ ~ N(0, 0.02) (θ ~ N(0, 0.02) for pilot-only). If P(> $0) moves by more than 10 points, the studio gets a warning that the pilot alone is not conclusive.
