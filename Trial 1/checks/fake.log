@@ -1,0 +1,805 @@
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 5 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 2 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 4 seconds.
+Initializing NUTS using jitter+adapt_diag...
+Sequential sampling (2 chains in 1 job)
+NUTS: [theta, phi, sigma_week, w_raw, sigma_day, lam, h, sigma_cust]
+Sampling 2 chains for 400 tune and 400 draw iterations (800 + 800 draws total) took 3 seconds.
+aa_day_5050 {'windows': 800, 'mean_est': np.float64(26.38), 'median_est': np.float64(78.942), 'mean_est_pct': np.float64(0.001), 'coverage': np.float64(0.974), 'false_claim': np.float64(0.01), 'false_neg_claim': np.float64(0.016), 'ols_coverage': np.float64(0.934), 'divergent_fits': 0}
+day_2of3 {'windows': 800, 'mean_est': np.float64(-127.985), 'median_est': np.float64(-53.713), 'mean_est_pct': np.float64(-0.002), 'coverage': np.float64(0.955), 'false_claim': np.float64(0.016), 'false_neg_claim': np.float64(0.029), 'ols_coverage': np.float64(0.916), 'divergent_fits': 0}
+day_5050 {'windows': 800, 'mean_est': np.float64(-36.244), 'median_est': np.float64(-15.199), 'mean_est_pct': np.float64(-0.0), 'coverage': np.float64(0.956), 'false_claim': np.float64(0.026), 'false_neg_claim': np.float64(0.016), 'ols_coverage': np.float64(0.901), 'divergent_fits': 0}
+week_pairs {'windows': 800, 'mean_est': np.float64(-207.041), 'median_est': np.float64(-122.622), 'mean_est_pct': np.float64(-0.006), 'coverage': np.float64(0.949), 'false_claim': np.float64(0.014), 'false_neg_claim': np.float64(0.035), 'ols_coverage': np.float64(0.928), 'divergent_fits': 2}
+.venv/bin/python -m solver.selfcheck fake --design  --windows 20 --out   9804.81s user 134.87s system 602% cpu 27:29.39 total

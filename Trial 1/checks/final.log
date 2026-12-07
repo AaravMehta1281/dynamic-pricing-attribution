@@ -1,0 +1,10 @@
+  [day_5050] prepared 40 studios in 4s
+  [day_5050] fitted 40 studios in 369s
+  [day_2of3] prepared 40 studios in 4s
+  [day_2of3] fitted 40 studios in 377s
+  [week_pairs] prepared 40 studios in 3s
+  [week_pairs] fitted 40 studios in 390s
+  [aa_day_5050] prepared 40 studios in 3s
+  [aa_day_5050] fitted 40 studios in 262s
+wrote predictions.csv, predictions_pilot_only.csv, ./diagnostics.csv
+.venv/bin/python -m solver --data benchmark_data --design all --setting  10992.17s user 112.34s system 786% cpu 23:32.32 total

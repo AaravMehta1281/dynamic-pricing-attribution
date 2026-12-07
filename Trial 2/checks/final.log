@@ -1,0 +1,4 @@
+prepared 40 studios in 4s
+fitted 40 studios in 392s
+wrote predictions.csv, predictions_pilot_only.csv, ./diagnostics.csv
+../.venv/bin/python -m solver --data pilot_data --setting final --out   3062.63s user 27.67s system 779% cpu 6:36.21 total

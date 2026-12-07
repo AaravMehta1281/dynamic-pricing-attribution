@@ -1,0 +1,161 @@
+studio_id,design,estimate_monthly,lo90,hi90,p_positive,est_bookings_monthly,truth_monthly_net,error,covered,scenarios
+S01,day_5050,2541.41,-7082.47,11218.03,0.671,33.0,1504.47,1036.9399999999998,True,UNLOGGED owner promo during pilot
+S02,day_5050,540.43,-2021.42,3048.34,0.641,-35.86,271.22,269.2099999999999,True,short history (400 days)
+S03,day_5050,6920.25,1345.66,11956.3,0.981,173.91,683.7,6236.55,False,competitor opened during history
+S04,day_5050,3233.71,-1400.87,8016.59,0.877,-34.38,4068.12,-834.4099999999999,True,unobserved local event during pilot
+S05,day_5050,-2006.21,-6318.41,2103.26,0.214,-40.2,-1188.24,-817.97,True,the pricer over-discounts (true effect likely negative)
+S06,day_5050,1143.13,-1832.65,3968.8,0.739,13.09,625.05,518.0800000000002,True,competitor opens mid-pilot
+S07,day_5050,-2554.33,-6250.65,996.76,0.128,-88.92,1254.7,-3809.0299999999997,False,unobserved local event during pilot
+S08,day_5050,368.45,-2195.97,2828.6,0.588,-10.28,80.44,288.01,True,very small studio
+S09,day_5050,6809.48,1966.24,11520.31,0.991,606.01,1125.66,5683.82,False,unobserved local event during pilot
+S10,day_5050,1104.89,-375.97,2507.68,0.89,80.31,41.66,1063.23,True,the pricer nearly inert (true effect near zero)
+S11,day_5050,-2215.54,-5777.36,1330.68,0.154,73.24,342.34,-2557.88,True,competitor opened during history
+S12,day_5050,-318.55,-6322.51,5333.32,0.472,4.52,732.77,-1051.32,True,short history (400 days)
+S13,day_5050,-7.58,-7061.75,6084.56,0.499,-15.09,53.36,-60.94,True,the pricer nearly inert (true effect near zero)
+S14,day_5050,-2250.71,-4837.13,396.21,0.081,-73.1,939.1,-3189.81,False,competitor opened during history
+S15,day_5050,-853.5,-4178.3,2593.91,0.353,-75.71,223.52,-1077.02,True,very small studio
+S16,day_5050,-1881.78,-7196.61,3163.78,0.284,-35.38,3106.63,-4988.41,True,UNLOGGED owner promo during pilot
+S17,day_5050,188.92,-1795.22,1960.55,0.568,65.08,40.27,148.64999999999998,True,very small studio
+S18,day_5050,920.48,-2566.51,4133.89,0.675,-22.46,4119.1,-3198.6200000000003,True,unobserved local event during pilot
+S19,day_5050,-8107.12,-20569.19,4403.65,0.139,67.43,-18286.69,10179.57,True,the pricer over-discounts (true effect likely negative)
+S20,day_5050,673.03,-2532.72,3964.3,0.619,7.23,485.06,187.96999999999997,True,seasonal pilot start 2026-06-01
+S21,day_5050,1160.17,-3309.02,5684.57,0.661,120.48,2230.52,-1070.35,True,owner adds a class/slot hour mid-pilot
+S22,day_5050,-2031.19,-5679.38,1805.31,0.175,-54.5,748.29,-2779.48,True,short history (300 days)
+S23,day_5050,-586.85,-3301.59,2484.88,0.369,-11.17,187.77,-774.62,True,unobserved local event during pilot
+S24,day_5050,9187.91,735.26,17455.4,0.961,197.32,-200.34,9388.25,False,competitor opens mid-pilot
+S25,day_5050,1588.67,-1758.26,4921.5,0.795,8.3,952.8,635.8700000000001,True,logged owner promo during pilot
+S26,day_5050,-428.51,-2441.43,1560.55,0.372,13.38,250.35,-678.86,True,
+S27,day_5050,-465.61,-3873.68,2775.2,0.408,33.11,125.21,-590.82,True,the pricer nearly inert (true effect near zero)
+S28,day_5050,491.44,-6989.48,8069.63,0.542,-3.78,2007.5,-1516.06,True,logged owner promo during pilot
+S29,day_5050,-1497.6,-4083.36,860.74,0.162,-33.68,163.16,-1660.76,True,competitor opened during history
+S30,day_5050,-1446.9,-4280.45,1306.41,0.212,7.15,426.74,-1873.64,True,UNLOGGED owner promo during pilot
+S31,day_5050,1001.3,-1348.46,3350.38,0.781,65.99,439.88,561.42,True,competitor opens mid-pilot
+S32,day_5050,-1146.46,-4460.75,2184.33,0.298,-39.22,502.91,-1649.3700000000001,True,
+S33,day_5050,1123.0,-2413.85,4559.84,0.683,47.79,1746.35,-623.3499999999999,True,competitor opens mid-pilot
+S34,day_5050,-692.13,-4261.91,2409.3,0.35,-5.28,1102.86,-1794.9899999999998,True,seasonal pilot start 2025-12-01
+S35,day_5050,3095.83,-9198.26,15004.75,0.653,51.63,4304.8,-1208.9700000000003,True,owner adds a class/slot hour mid-pilot
+S36,day_5050,559.25,-4515.36,5822.63,0.561,103.95,1673.61,-1114.36,True,seasonal pilot start 2026-01-05
+S37,day_5050,-3609.7,-15880.65,7330.18,0.296,-2.13,-4705.43,1095.7300000000005,True,the pricer over-discounts (true effect likely negative)
+S38,day_5050,-431.6,-3642.14,2548.16,0.408,-53.0,447.04,-878.6400000000001,True,UNLOGGED owner promo during pilot
+S39,day_5050,501.93,-7115.99,7943.3,0.541,-73.45,4564.51,-4062.5800000000004,True,logged owner promo during pilot
+S40,day_5050,332.89,-4595.47,5276.69,0.534,174.87,-532.43,865.3199999999999,True,seasonal pilot start 2025-11-03
+S01,day_2of3,4481.14,-5665.04,13960.8,0.768,65.37,1504.47,2976.67,True,UNLOGGED owner promo during pilot
+S02,day_2of3,1996.85,-825.1,4676.24,0.881,176.01,271.22,1725.6299999999999,True,short history (400 days)
+S03,day_2of3,-484.97,-5753.35,5269.0,0.446,42.86,683.7,-1168.67,True,competitor opened during history
+S04,day_2of3,2990.0,-1775.89,8187.59,0.859,-35.91,4068.12,-1078.12,True,unobserved local event during pilot
+S05,day_2of3,4787.62,636.06,8744.43,0.969,141.99,-1188.24,5975.86,False,the pricer over-discounts (true effect likely negative)
+S06,day_2of3,-534.21,-3825.69,2637.97,0.386,-11.17,625.05,-1159.26,True,competitor opens mid-pilot
+S07,day_2of3,-2148.17,-6031.63,1799.23,0.203,-68.42,1254.7,-3402.87,True,unobserved local event during pilot
+S08,day_2of3,696.52,-1787.76,3294.98,0.689,-1.69,80.44,616.0799999999999,True,very small studio
+S09,day_2of3,-895.18,-6266.4,4467.68,0.394,75.85,1125.66,-2020.8400000000001,True,unobserved local event during pilot
+S10,day_2of3,594.88,-945.09,2176.79,0.746,28.23,41.66,553.22,True,the pricer nearly inert (true effect near zero)
+S11,day_2of3,-3641.19,-7759.11,24.85,0.053,-74.04,342.34,-3983.53,False,competitor opened during history
+S12,day_2of3,-7524.5,-14086.22,-1115.8,0.019,-205.49,732.77,-8257.27,False,short history (400 days)
+S13,day_2of3,-250.86,-7177.01,6513.66,0.48,-28.28,53.36,-304.22,True,the pricer nearly inert (true effect near zero)
+S14,day_2of3,-923.39,-3954.82,2086.76,0.311,-36.44,939.1,-1862.49,True,competitor opened during history
+S15,day_2of3,-3132.69,-6631.76,493.01,0.066,-71.06,223.52,-3356.21,True,very small studio
+S16,day_2of3,4954.51,-1140.93,10803.03,0.91,1.51,3106.63,1847.88,True,UNLOGGED owner promo during pilot
+S17,day_2of3,-354.16,-2260.98,1347.99,0.375,-87.73,40.27,-394.43,True,very small studio
+S18,day_2of3,392.86,-3012.72,3633.31,0.577,-22.46,4119.1,-3726.2400000000002,False,unobserved local event during pilot
+S19,day_2of3,-14811.86,-27236.12,-2066.83,0.025,-27.08,-18286.69,3474.829999999998,True,the pricer over-discounts (true effect likely negative)
+S20,day_2of3,-197.51,-3841.63,3070.57,0.458,-14.3,485.06,-682.5699999999999,True,seasonal pilot start 2026-06-01
+S21,day_2of3,2241.99,-2556.94,7235.6,0.778,75.04,2230.52,11.4699999999998,True,owner adds a class/slot hour mid-pilot
+S22,day_2of3,-3178.52,-7601.73,995.39,0.094,-149.91,748.29,-3926.81,True,short history (300 days)
+S23,day_2of3,-2948.64,-6933.72,494.72,0.091,-82.68,187.77,-3136.41,True,unobserved local event during pilot
+S24,day_2of3,6890.64,-1515.0,16250.46,0.906,241.84,-200.34,7090.9800000000005,True,competitor opens mid-pilot
+S25,day_2of3,-1334.33,-5011.96,2103.1,0.244,-35.54,952.8,-2287.13,True,logged owner promo during pilot
+S26,day_2of3,-81.59,-2352.95,1850.54,0.468,-39.93,250.35,-331.94,True,
+S27,day_2of3,-852.03,-4502.76,2430.99,0.339,-74.11,125.21,-977.24,True,the pricer nearly inert (true effect near zero)
+S28,day_2of3,1445.7,-6189.48,9416.86,0.605,16.23,2007.5,-561.8,True,logged owner promo during pilot
+S29,day_2of3,128.96,-2354.72,2600.0,0.532,55.42,163.16,-34.19999999999999,True,competitor opened during history
+S30,day_2of3,-1308.31,-5129.68,2377.95,0.271,-183.57,426.74,-1735.05,True,UNLOGGED owner promo during pilot
+S31,day_2of3,671.92,-1788.09,2938.38,0.692,108.54,439.88,232.03999999999996,True,competitor opens mid-pilot
+S32,day_2of3,-3332.13,-7048.84,289.09,0.067,-74.71,502.91,-3835.04,False,
+S33,day_2of3,1644.84,-2680.42,5658.35,0.737,13.7,1746.35,-101.50999999999999,True,competitor opens mid-pilot
+S34,day_2of3,626.32,-2619.38,3586.8,0.618,-28.31,1102.86,-476.53999999999985,True,seasonal pilot start 2025-12-01
+S35,day_2of3,-1123.15,-14234.83,11621.67,0.443,13.59,4304.8,-5427.950000000001,True,owner adds a class/slot hour mid-pilot
+S36,day_2of3,1772.3,-3777.5,7470.5,0.704,83.47,1673.61,98.69000000000005,True,seasonal pilot start 2026-01-05
+S37,day_2of3,-5389.32,-18932.85,6758.88,0.235,29.96,-4705.43,-683.8899999999994,True,the pricer over-discounts (true effect likely negative)
+S38,day_2of3,-961.14,-4488.49,2693.94,0.324,-63.77,447.04,-1408.18,True,UNLOGGED owner promo during pilot
+S39,day_2of3,4756.06,-3406.19,12730.15,0.838,113.87,4564.51,191.55000000000018,True,logged owner promo during pilot
+S40,day_2of3,1620.33,-3580.64,6756.91,0.702,240.89,-532.43,2152.7599999999998,True,seasonal pilot start 2025-11-03
+S01,week_pairs,-3992.3,-13978.25,6105.05,0.236,-10.83,1504.47,-5496.77,True,UNLOGGED owner promo during pilot
+S02,week_pairs,-471.74,-3311.74,2257.49,0.388,-60.32,271.22,-742.96,True,short history (400 days)
+S03,week_pairs,2710.6,-3323.21,8061.44,0.778,69.25,683.7,2026.8999999999999,True,competitor opened during history
+S04,week_pairs,6406.84,1545.8,11137.26,0.981,48.8,4068.12,2338.7200000000003,True,unobserved local event during pilot
+S05,week_pairs,-115.22,-4585.33,4056.23,0.484,49.19,-1188.24,1073.02,True,the pricer over-discounts (true effect likely negative)
+S06,week_pairs,-942.03,-4138.19,1966.53,0.315,-53.05,625.05,-1567.08,True,competitor opens mid-pilot
+S07,week_pairs,1848.76,-1741.15,5262.07,0.794,62.94,1254.7,594.06,True,unobserved local event during pilot
+S08,week_pairs,281.14,-2566.87,2740.66,0.581,13.52,80.44,200.7,True,very small studio
+S09,week_pairs,5475.6,477.56,10680.14,0.97,360.1,1125.66,4349.9400000000005,True,unobserved local event during pilot
+S10,week_pairs,133.63,-1547.88,1620.77,0.547,-15.3,41.66,91.97,True,the pricer nearly inert (true effect near zero)
+S11,week_pairs,-264.58,-3738.46,3492.05,0.465,-82.29,342.34,-606.92,True,competitor opened during history
+S12,week_pairs,-8444.69,-15019.74,-2095.71,0.01,-151.5,732.77,-9177.460000000001,False,short history (400 days)
+S13,week_pairs,-462.32,-6920.06,6233.47,0.454,11.35,53.36,-515.68,True,the pricer nearly inert (true effect near zero)
+S14,week_pairs,-1056.71,-3747.86,1817.71,0.281,-88.83,939.1,-1995.81,True,competitor opened during history
+S15,week_pairs,-1399.05,-5087.32,2209.64,0.251,-35.2,223.52,-1622.57,True,very small studio
+S16,week_pairs,4080.9,-1593.13,9628.52,0.888,86.18,3106.63,974.27,True,UNLOGGED owner promo during pilot
+S17,week_pairs,-602.95,-2509.94,1323.0,0.295,-68.15,40.27,-643.22,True,very small studio
+S18,week_pairs,2330.5,-1090.5,5552.53,0.884,-4.72,4119.1,-1788.6000000000004,True,unobserved local event during pilot
+S19,week_pairs,-11697.14,-24593.51,85.02,0.053,-40.89,-18286.69,6589.549999999999,True,the pricer over-discounts (true effect likely negative)
+S20,week_pairs,-484.92,-4059.29,2929.46,0.411,-51.23,485.06,-969.98,True,seasonal pilot start 2026-06-01
+S21,week_pairs,7396.82,1969.42,12215.49,0.991,-76.17,2230.52,5166.299999999999,True,owner adds a class/slot hour mid-pilot
+S22,week_pairs,-4109.84,-8674.17,40.15,0.057,-222.85,748.29,-4858.13,False,short history (300 days)
+S23,week_pairs,-903.9,-4941.55,2512.35,0.331,-28.56,187.77,-1091.67,True,unobserved local event during pilot
+S24,week_pairs,-3436.93,-11771.22,5095.35,0.269,-38.14,-200.34,-3236.5899999999997,True,competitor opens mid-pilot
+S25,week_pairs,4041.19,947.27,7075.43,0.983,151.38,952.8,3088.3900000000003,True,logged owner promo during pilot
+S26,week_pairs,117.31,-1969.15,2048.38,0.536,43.66,250.35,-133.04,True,
+S27,week_pairs,-1714.97,-5213.33,1629.13,0.195,106.21,125.21,-1840.18,True,the pricer nearly inert (true effect near zero)
+S28,week_pairs,-2644.52,-9859.2,4374.51,0.269,-51.57,2007.5,-4652.02,True,logged owner promo during pilot
+S29,week_pairs,-1173.9,-3980.19,1219.92,0.232,-39.7,163.16,-1337.0600000000002,True,competitor opened during history
+S30,week_pairs,-2889.37,-6126.32,431.09,0.077,86.03,426.74,-3316.1099999999997,True,UNLOGGED owner promo during pilot
+S31,week_pairs,47.94,-2663.61,2293.34,0.515,19.0,439.88,-391.94,True,competitor opens mid-pilot
+S32,week_pairs,-4368.78,-7565.6,-729.1,0.018,-128.36,502.91,-4871.69,False,
+S33,week_pairs,2339.73,-1322.3,5752.89,0.861,0.04,1746.35,593.3800000000001,True,competitor opens mid-pilot
+S34,week_pairs,1166.28,-1963.97,4352.25,0.719,-50.78,1102.86,63.42000000000007,True,seasonal pilot start 2025-12-01
+S35,week_pairs,-2537.47,-14016.13,8076.31,0.36,-41.4,4304.8,-6842.27,True,owner adds a class/slot hour mid-pilot
+S36,week_pairs,2917.07,-2428.45,7765.63,0.832,162.92,1673.61,1243.4600000000003,True,seasonal pilot start 2026-01-05
+S37,week_pairs,-2453.38,-14472.44,8283.23,0.378,41.31,-4705.43,2252.05,True,the pricer over-discounts (true effect likely negative)
+S38,week_pairs,-2172.2,-5821.7,1573.04,0.168,-120.97,447.04,-2619.24,True,UNLOGGED owner promo during pilot
+S39,week_pairs,11534.92,5040.99,17887.04,0.997,125.37,4564.51,6970.41,False,logged owner promo during pilot
+S40,week_pairs,-1721.63,-6767.88,3279.21,0.284,64.1,-532.43,-1189.2000000000003,True,seasonal pilot start 2025-11-03
+S01,aa_day_5050,-4717.63,-13802.07,4471.17,0.2,-0.2,0.0,-4717.63,True,UNLOGGED owner promo during pilot
+S02,aa_day_5050,474.94,-1710.67,2386.91,0.645,-38.45,0.0,474.94,True,short history (400 days)
+S03,aa_day_5050,4722.55,123.27,8868.87,0.951,91.53,0.0,4722.55,False,competitor opened during history
+S04,aa_day_5050,2012.59,-2345.28,5915.04,0.788,29.05,0.0,2012.59,True,unobserved local event during pilot
+S05,aa_day_5050,-1848.5,-5031.97,1347.11,0.184,-68.14,0.0,-1848.5,True,the pricer over-discounts (true effect likely negative)
+S06,aa_day_5050,765.26,-1636.77,3115.57,0.706,27.47,0.0,765.26,True,competitor opens mid-pilot
+S07,aa_day_5050,-3527.8,-6707.08,-492.56,0.029,-113.94,0.0,-3527.8,False,unobserved local event during pilot
+S08,aa_day_5050,-224.14,-2854.11,2245.89,0.426,-24.6,0.0,-224.14,True,very small studio
+S09,aa_day_5050,5203.47,1037.27,9051.27,0.982,466.87,0.0,5203.47,False,unobserved local event during pilot
+S10,aa_day_5050,901.78,-531.22,2124.24,0.851,71.99,0.0,901.78,True,the pricer nearly inert (true effect near zero)
+S11,aa_day_5050,55.14,-2841.46,2709.86,0.521,163.65,0.0,55.14,True,competitor opened during history
+S12,aa_day_5050,193.84,-4622.97,4870.91,0.53,-21.63,0.0,193.84,True,short history (400 days)
+S13,aa_day_5050,760.37,-5466.16,6403.47,0.587,-10.86,0.0,760.37,True,the pricer nearly inert (true effect near zero)
+S14,aa_day_5050,-1964.78,-3873.87,20.37,0.055,-32.35,0.0,-1964.78,True,competitor opened during history
+S15,aa_day_5050,-825.25,-3831.12,2277.44,0.338,-77.1,0.0,-825.25,True,very small studio
+S16,aa_day_5050,-1707.85,-6163.38,2858.71,0.281,3.48,0.0,-1707.85,True,UNLOGGED owner promo during pilot
+S17,aa_day_5050,188.51,-1220.17,1545.49,0.583,66.92,0.0,188.51,True,very small studio
+S18,aa_day_5050,1065.39,-1535.55,3782.7,0.734,-19.95,0.0,1065.39,True,unobserved local event during pilot
+S19,aa_day_5050,-3995.74,-16483.66,7897.64,0.297,-12.33,0.0,-3995.74,True,the pricer over-discounts (true effect likely negative)
+S20,aa_day_5050,-670.62,-3728.46,2408.75,0.363,-48.71,0.0,-670.62,True,seasonal pilot start 2026-06-01
+S21,aa_day_5050,542.02,-3551.47,4287.14,0.594,55.19,0.0,542.02,True,owner adds a class/slot hour mid-pilot
+S22,aa_day_5050,661.14,-2393.07,3762.8,0.642,53.78,0.0,661.14,True,short history (300 days)
+S23,aa_day_5050,-1086.26,-3792.48,1449.53,0.248,-24.61,0.0,-1086.26,True,unobserved local event during pilot
+S24,aa_day_5050,6805.63,-686.78,14386.11,0.927,114.68,0.0,6805.63,True,competitor opens mid-pilot
+S25,aa_day_5050,-19.44,-2829.14,2957.64,0.496,-37.43,0.0,-19.44,True,logged owner promo during pilot
+S26,aa_day_5050,-2.41,-1628.22,1549.54,0.497,41.88,0.0,-2.41,True,
+S27,aa_day_5050,-365.88,-2903.3,2415.75,0.409,34.37,0.0,-365.88,True,the pricer nearly inert (true effect near zero)
+S28,aa_day_5050,-1242.17,-8497.5,5883.13,0.365,-46.82,0.0,-1242.17,True,logged owner promo during pilot
+S29,aa_day_5050,-891.58,-3006.08,1196.74,0.244,-15.02,0.0,-891.58,True,competitor opened during history
+S30,aa_day_5050,-1172.28,-4128.44,1610.53,0.244,-26.45,0.0,-1172.28,True,UNLOGGED owner promo during pilot
+S31,aa_day_5050,1120.62,-821.04,3078.65,0.81,46.35,0.0,1120.62,True,competitor opens mid-pilot
+S32,aa_day_5050,1049.12,-1803.26,3821.93,0.729,17.52,0.0,1049.12,True,
+S33,aa_day_5050,-667.63,-4029.51,2587.27,0.376,20.86,0.0,-667.63,True,competitor opens mid-pilot
+S34,aa_day_5050,-854.88,-3994.67,2037.09,0.334,-5.41,0.0,-854.88,True,seasonal pilot start 2025-12-01
+S35,aa_day_5050,-162.98,-11056.84,11059.62,0.487,32.84,0.0,-162.98,True,owner adds a class/slot hour mid-pilot
+S36,aa_day_5050,32.29,-4047.76,4497.98,0.503,52.97,0.0,32.29,True,seasonal pilot start 2026-01-05
+S37,aa_day_5050,-3970.88,-15681.99,7198.08,0.289,-33.04,0.0,-3970.88,True,the pricer over-discounts (true effect likely negative)
+S38,aa_day_5050,-640.25,-2836.19,1783.46,0.322,-60.2,0.0,-640.25,True,UNLOGGED owner promo during pilot
+S39,aa_day_5050,-630.87,-6417.66,6005.49,0.436,-54.95,0.0,-630.87,True,logged owner promo during pilot
+S40,aa_day_5050,-2107.76,-6413.05,1886.19,0.181,-36.79,0.0,-2107.76,True,seasonal pilot start 2025-11-03

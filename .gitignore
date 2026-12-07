@@ -1,0 +1,22 @@
+# local environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# never commit the answer key (leakage rule)
+benchmark_answer_key/
+
+# benchmark data package (47 MB; kept local)
+benchmark_data/
+
+# scratch / development runs
+**/outputs/dev/
+
+# Trial 2: never commit the answer key; data kept local
+pilot_answer_key/
+pilot_data/
+*.zip
+
+# per-trial scratch (dev runs)
+**/scratch/
