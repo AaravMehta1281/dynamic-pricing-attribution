@@ -24,6 +24,7 @@
 | `checks/` | Fake pilots in history, arithmetic check, run logs, summary tables |
 | `scores/` | Per-studio scores against the answer key (`score.py` output) |
 | `solver/` | The code (below) |
+| `tests/` | Unit tests that need no benchmark data: `../.venv/bin/python -m pytest` |
 | `scratch/` | Development runs (not committed) |
 | Data and answer-key folders | Kept local and git-ignored, **never committed** |
 
